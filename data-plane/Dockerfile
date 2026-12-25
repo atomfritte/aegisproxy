@@ -2,7 +2,7 @@
 # AegisProxy data-plane worker (mitmproxy 12 + AegisProxy addon).
 #   docker build -t ghcr.io/atomfritte/aegisproxy-data-plane:v3.0.0 data-plane/   (or: make images)
 # Base images are pinned by digest (tag kept for readability; Dependabot updates both).
-FROM mitmproxy/mitmproxy:12.3.1@sha256:e2f810b6e618258dd4980716da143c4a8de0edcb3243264baea398e2185bbbfb
+FROM mitmproxy/mitmproxy:12.3.2@sha256:1287b9c8624fb66542863408db36775f990404ad3963df85557ad430057e7687
 
 USER root
 # Every package added to the base image is pinned by hash; a missing or mismatching hash fails the build.
